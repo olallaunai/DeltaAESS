@@ -1,2 +1,2 @@
 # DeltaAESS
-Delta Robot control and applications.
+Delta configuration robot control.
